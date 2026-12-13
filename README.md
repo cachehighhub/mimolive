@@ -123,3 +123,4 @@ Source resolution sets the ceiling for sharpness. A 720p camera upscaled to a 4K
 Mimolive is a trademark of Boinx Software. Windows is a trademark of Microsoft Corporation. Features and interface details may change with product releases.
 
 <!-- m:ad748f57d8 -->
+
